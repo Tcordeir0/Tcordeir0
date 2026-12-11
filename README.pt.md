@@ -30,9 +30,12 @@ A minha experiência abrange telemetria industrial, plataformas full-stack, dese
 | Projeto | Destaques técnicos |
 | --- | --- |
 | **[IntraNet](https://github.com/Tcordeir0/IntraNet)** | Showcase de plataforma empresarial com chamados Kanban, SLA, telemetria de ativos e controlo de acessos. React, TypeScript, Supabase. |
-| **[Nova](https://github.com/Tcordeir0/nova)** | Frontend de assistente de IA com voz, histórico e integração com serviços self-hosted. React, TypeScript, Expo. Requer backend separado. |
-| **[Melão Ticket](https://github.com/Tcordeir0/melao-Ticket)** | MVP de CRM WhatsApp multi-tenant com mensagens em tempo real, webhooks e gestão de contactos. Integração e implantação ainda em desenvolvimento. |
+| **[Nova](https://github.com/Tcordeir0/nova)** | Assistente de IA para comunicação e automação, com voz e integração de serviços self-hosted. A automação WhatsApp faz parte do âmbito mais amplo; o repositório público contém o frontend. React, TypeScript, Expo. Requer backend separado. |
 | **[Home Gym Tracker v2](https://github.com/Tcordeir0/home-gym-tracker-v2)** | PWA gamificada com suporte offline, React 19, TypeScript, Zustand e Supabase; automatização de releases com GitHub Actions. |
+
+## Engenharia de IA independente
+
+**[Lume — Personal AI Workspace](projects/lume.md)** — plataforma independente de IA orientada à privacidade, com gestão de conversas, inferência própria e ferramentas extensíveis. O código permanece privado; a apresentação distingue funcionalidades implementadas, experimentais e planeadas.
 
 ## Experiência profissional
 
