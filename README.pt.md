@@ -37,6 +37,8 @@ A minha experiência abrange telemetria industrial, plataformas full-stack, dese
 
 **[Lume — Personal AI Workspace](projects/lume.md)** — plataforma independente de IA orientada à privacidade, com gestão de conversas, inferência própria e ferramentas extensíveis. O código permanece privado; a apresentação distingue funcionalidades implementadas, experimentais e planeadas.
 
+[Estudos de caso de engenharia](projects/engineering-case-studies.md)
+
 ## Experiência profissional
 
 - **Digitalização industrial:** migração de medições manuais para aquisição de dados por sensores, armazenamento persistente e visualização operacional.
