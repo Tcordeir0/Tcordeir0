@@ -37,6 +37,8 @@ My work spans industrial telemetry, full-stack platforms, native mobile developm
 
 **[Lume — Personal AI Workspace](projects/lume.md)** — an independent, privacy-oriented AI platform focused on conversation management, self-hosted inference and extensible tools. Its source remains private; the showcase distinguishes implemented work from experimental and planned capabilities.
 
+[Engineering case studies](projects/engineering-case-studies.md)
+
 ## Professional experience
 
 - **Industrial digitalisation:** migration from manual measurements to sensor-driven data acquisition, persistent storage and operational visualisation.
