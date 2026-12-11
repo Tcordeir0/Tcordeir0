@@ -30,9 +30,12 @@ My work spans industrial telemetry, full-stack platforms, native mobile developm
 | Project | Engineering highlights |
 | --- | --- |
 | **[IntraNet](https://github.com/Tcordeir0/IntraNet)** | Corporate operations platform showcase: Kanban support tickets, SLA tracking, asset telemetry and role-based access. React, TypeScript, Supabase. |
-| **[Nova](https://github.com/Tcordeir0/nova)** | Personal AI assistant frontend with voice interaction, conversation history and integration with self-hosted services. React, TypeScript, Expo. Requires a separate backend. |
-| **[Melão Ticket](https://github.com/Tcordeir0/melao-Ticket)** | Multi-tenant WhatsApp CRM MVP with real-time messaging, webhooks and contact management. Integration and deployment work remains in progress. |
+| **[Nova](https://github.com/Tcordeir0/nova)** | AI assistant for communication and automation, with voice interaction and self-hosted service integration. WhatsApp automation is part of the broader project scope; the public repository is the frontend. React, TypeScript, Expo. Requires a separate backend. |
 | **[Home Gym Tracker v2](https://github.com/Tcordeir0/home-gym-tracker-v2)** | Offline-capable, gamified PWA rebuilt with React 19, TypeScript, Zustand and Supabase; release automation via GitHub Actions. |
+
+## Independent AI engineering
+
+**[Lume — Personal AI Workspace](projects/lume.md)** — an independent, privacy-oriented AI platform focused on conversation management, self-hosted inference and extensible tools. Its source remains private; the showcase distinguishes implemented work from experimental and planned capabilities.
 
 ## Professional experience
 
